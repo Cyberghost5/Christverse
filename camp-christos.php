@@ -64,7 +64,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['apply_camp'])) {
                                 <p>Please be informed that you will need to access the WhatsApp group for more information.</p>
                                 <p>Find the link below.</p>
                                 <p style='margin-top: 30px; text-align: center;'>
-                                    <a href='https://chat.whatsapp.com/HVKdFeyyxCW5TIj3A0HqRA' style='background-color: #CE9B2E; color: white; padding: 12px 25px; text-decoration: none; border-radius: 30px; font-weight: bold; display: inline-block;'>Explore the Community</a>
+                                    <a href='https://chat.whatsapp.com/JoStqpF5NhA3pZhtgnJnbg?s=cl&p=i&iam=2' style='background-color: #CE9B2E; color: white; padding: 12px 25px; text-decoration: none; border-radius: 30px; font-weight: bold; display: inline-block;'>Explore the Community</a>
                                 </p>
                                 <p>We hope you have a wonderful journey with us. May you learn Christ and make Him known to your world.</p>
 
