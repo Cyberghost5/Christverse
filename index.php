@@ -314,7 +314,7 @@
                         </div>
                         <div class="team-text bg-light text-center p-4">
                             <h5>Sharon Kwayama</h5>
-                            <p class="text-primary">Director of Finances</p>
+                            <p class="text-primary">Director of Finance and Income/Abuja Team lead</p>
                             <div class="team-social text-center">
                                 <a class="btn btn-square" href="https://www.instagram.com/your.girl_sharon?igsh=c21zaGw1M2E5ZWJ5" target="_blank"><i class="fab fa-instagram"></i></a>
                             </div>
