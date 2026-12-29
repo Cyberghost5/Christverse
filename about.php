@@ -208,8 +208,6 @@
                             <p class="text-primary">Prayer Coordinator</p>
                             <div class="team-social text-center">
                                 <a class="btn btn-square" href="https://instagram.com/mrmiles_001" target="_blank"><i class="fab fa-instagram"></i></a>
-                            </div>
-                            <div class="team-social text-center">
                                 <a class="btn btn-square" href="https://www.linkedin.com/in/reuben-samuel-823a3a282?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"><i class="fab fa-linkedin"></i></a>
                             </div>
                         </div>
