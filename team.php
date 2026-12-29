@@ -115,7 +115,38 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="1.3s">
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="1.1s">
+                    <div class="team-item position-relative rounded overflow-hidden">
+                        <div class="overflow-hidden">
+                            <img class="img-fluid" src="img/team-10.jpg" alt="Reuben Samuel Ojonemile">
+                        </div>
+                        <div class="team-text bg-light text-center p-4">
+                            <h5>Reuben Samuel Ojonemile</h5>
+                            <p class="text-primary">Prayer Coordinator</p>
+                            <div class="team-social text-center">
+                                <a class="btn btn-square" href="https://instagram.com/mrmiles_001" target="_blank"><i class="fab fa-instagram"></i></a>
+                            </div>
+                            <div class="team-social text-center">
+                                <a class="btn btn-square" href="https://www.linkedin.com/in/reuben-samuel-823a3a282?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="1.1s">
+                    <div class="team-item position-relative rounded overflow-hidden">
+                        <div class="overflow-hidden">
+                            <img class="img-fluid" src="img/team-10.jpg" alt="Sophia Zanabo Agbi">
+                        </div>
+                        <div class="team-text bg-light text-center p-4">
+                            <h5>Sophia Zanabo Agbi</h5>
+                            <p class="text-primary">Communications and Community Manager</p>
+                            <div class="team-social text-center">
+                                <a class="btn btn-square" href="https://instagram.com/Zanphia" target="_blank"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="1.3s">
                     <div class="team-item position-relative rounded overflow-hidden">
                         <div class="overflow-hidden">
                             <img class="img-fluid" src="img/team-7.jpg" alt="Laura Godknows">
@@ -128,7 +159,7 @@
                             </div>
                         </div>
                     </div>
-                </div>
+                </div> -->
                 <!-- <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="1.5s">
                     <div class="team-item position-relative rounded overflow-hidden">
                         <div class="overflow-hidden">
