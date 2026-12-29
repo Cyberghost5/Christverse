@@ -369,7 +369,7 @@
                 <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="1.1s">
                     <div class="team-item position-relative rounded overflow-hidden">
                         <div class="overflow-hidden">
-                            <img class="img-fluid" src="img/team-10.jpg" alt="Sophia Zanabo Agbi">
+                            <img class="img-fluid" src="img/team-11.jpg" alt="Sophia Zanabo Agbi">
                         </div>
                         <div class="team-text bg-light text-center p-4">
                             <h5>Sophia Zanabo Agbi</h5>
